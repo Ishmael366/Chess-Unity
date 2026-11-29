@@ -1,0 +1,1 @@
+Original saved Unity source compiled with Unity 2022.3.62f3 LTS and WebGL support. Build helper adds browser export configuration and required package compatibility. Original game scripts, scenes and required notices retained. Compression is lossless and raw file hashes are recorded. Source provenance is retained in the upstream README and license files.
